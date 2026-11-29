@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.tech24.example/sitemap.xml
